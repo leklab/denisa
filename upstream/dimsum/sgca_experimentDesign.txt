@@ -1,0 +1,7 @@
+sample_name	experiment_replicate	selection_id	selection_replicate	technical_replicate	pair1	pair2
+sgca1low	1	0		1		
+sgca2low	2	0		2		
+sgca3low	3	0		3		
+sgca1high	1	1	1	1		
+sgca2high	2	1	1	2		
+sgca3high	3	1	1	3		
