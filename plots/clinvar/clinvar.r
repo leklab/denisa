@@ -26,9 +26,8 @@ df$block <- cut(df$site, breaks = breaks, labels = labels)
 
 # Filter data
 df <- df[df$codon <= 316,]
-df <- df[df$functional_score != 0,]
+df <- df[is.finite(df$fitness_normalized),]
 df$gnomad4[is.na(df$gnomad4)] <- 0
-df$fitness_normalized <- log2(df$functional_score)
 
 all_blocks <- df
 

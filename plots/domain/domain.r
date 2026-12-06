@@ -29,7 +29,7 @@ labels <- c("blk1", "blk2", "blk3", "blk4", "blk5")
 df$block <- cut(df$site, breaks = breaks, labels = labels)
 
 # Filter data
-df <- df[df$functional_score != 0,]
+df <- df[is.finite(df$fitness_normalized),]
 df <- df[df$classification == "Nonsense",]
 
 # Define domains
@@ -53,7 +53,7 @@ lab_df <- domains %>%
 
 # Prepare plot data
 df_plot <- df %>%
-  mutate(log2_fs = ifelse(is.infinite(log2(functional_score)), NA_real_, log2(functional_score)))
+  mutate(log2_fs = fitness_normalized)
 
 # Generate domain plot
 plot <- ggplot() +

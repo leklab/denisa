@@ -26,9 +26,8 @@ df$block <- cut(df$site, breaks = breaks, labels = labels)
 
 # Filter data
 df <- df[df$classification == "Missense",]
-df <- df[df$functional_score != 0,]
+df <- df[is.finite(df$fitness_normalized),]
 df$gnomad4[is.na(df$gnomad4)] <- 0
-df$functional_score <- log2(df$functional_score)
 
 # Define ClinVar pathogenic variants
 clinvar_pos <- c("Pathogenic/Likely pathogenic", "Pathogenic", "Likely pathogenic")
@@ -40,16 +39,16 @@ df <- df[!df$response == 2,]
 
 # Prepare predictor scores
 df <- df %>%
-  mutate(across(c(meta_svm_score, cadd, revel_score, functional_score, mvp_rankscore,
+  mutate(across(c(meta_svm_score, cadd, revel_score, fitness_normalized, mvp_rankscore,
                   MutScore, primateAI_3D, Maverick_RecScore, alphamissense),
                 ~ ifelse(is.na(.), 0, .))) %>%
-  mutate(across(c(meta_svm_score, cadd, revel_score, functional_score, mvp_rankscore,
+  mutate(across(c(meta_svm_score, cadd, revel_score, fitness_normalized, mvp_rankscore,
                   MutScore, primateAI_3D, Maverick_RecScore, alphamissense),
                 as.numeric)) %>%
   filter(meta_svm_score != 0 &
            cadd != 0 &
            revel_score != 0 &
-           functional_score != 0 &
+           fitness_normalized != 0 &
            mvp_rankscore != 0 &
            MutScore != 0 &
            primateAI_3D != 0 &
@@ -60,7 +59,7 @@ df <- df %>%
 roc_data_metaSVM <- roc(df$response, df$meta_svm_score)
 roc_data_CADD <- roc(df$response, df$cadd)
 roc_data_REVEL <- roc(df$response, df$revel_score)
-roc_data_smurf <- roc(df$response, df$functional_score)
+roc_data_smurf <- roc(df$response, df$fitness_normalized)
 roc_data_gMVP_rankscore <- roc(df$response, df$mvp_rankscore)
 roc_data_mutscore <- roc(df$response, df$MutScore)
 roc_primateai <- roc(df$response, df$primateAI_3D)

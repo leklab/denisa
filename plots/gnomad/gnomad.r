@@ -32,7 +32,7 @@ df$gnomad4[is.na(df$gnomad4)] <- 0
 df$gnomad_v4_genome_exome_af <- df$gnomad4
 
 df <- df[df$gnomad_v4_genome_exome_af != 0,]
-df <- df[df$functional_score != 0,]
+df <- df[is.finite(df$fitness_normalized),]
 
 # Define axis limits
 min_allele_freq <- min(df$gnomad_v4_genome_exome_af) - 0.06
@@ -49,7 +49,7 @@ variant_count_number <- nrow(df)
 
 # Generate gnomAD scatter plot
 plot <- ggplot(df, aes(x = gnomad_v4_genome_exome_af,
-                       y = log2(functional_score),
+                       y = fitness_normalized,
                        color = classification)) +
   geom_jitter(size = 3, width = 0.05, height = 0.05) +
   geom_hline(yintercept = 0, linetype = "dashed", color = "black", size = 1) +

@@ -5,7 +5,7 @@ library(grid)
 library(colorspace)
 library(tibble)
 
-df <- read.delim("../sgca_smurf_scores_mapped_anno_v3_syn3iqr_conf.tsv")
+df <- read.delim("sgca_mls.tsv")
 
 breaks <- c(-Inf, 205, 444, 683, 922, Inf)
 labels <- c("blk1", "blk2", "blk3", "blk4", "blk5")
