@@ -1,0 +1,10 @@
+region	predictor	n	Spearman_damage_vs_SMuRF	mean_absolute_damage_rank_error	SMuRF_preserved_n	top_quartile_predicted_damage_among_preserved_n	top_quartile_predicted_damage_among_preserved_pct	native_pathogenic_flag_among_preserved_n	native_pathogenic_flag_among_preserved_pct
+Full_gene	MAVERICK	2425	0.543	0.213	1639	196	12	1071	65.3
+Full_gene	AlphaMissense	2425	0.456	0.236	1639	244	14.9	217	13.2
+Full_gene	VESM3B	2425	0.461	0.236	1639	226	13.8	NA	NA
+Residues_1_315	MAVERICK	1956	0.494	0.215	1188	195	16.4	994	83.7
+Residues_1_315	AlphaMissense	1956	0.573	0.218	1188	141	11.9	131	11
+Residues_1_315	VESM3B	1956	0.572	0.221	1188	123	10.4	NA	NA
+Cytoplasmic_316_387	MAVERICK	469	0.258	0.204	451	1	0.2	77	17.1
+Cytoplasmic_316_387	AlphaMissense	469	0.112	0.308	451	103	22.8	86	19.1
+Cytoplasmic_316_387	VESM3B	469	0.196	0.3	451	103	22.8	NA	NA

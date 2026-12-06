@@ -1,0 +1,4 @@
+protein	analysis	selected_PLP_sites	selected_total_sites	selected_PLP_fraction	control_PLP_sites	control_total_sites	control_PLP_fraction	Fisher_OR	Fisher_two_sided_p	selected_annotated_sites_n	control_annotated_sites_n	selected_PLP_annotated	control_PLP_annotated	annotated_only_Fisher_p	selected_VUS_n	control_VUS_n	selected_conflicting_n	control_conflicting_n	selected_unannotated_n	control_unannotated_n
+SGCA	CDHL_12_vs_CDHL_exposed_noncontact	4	12	0.333333333333	5	46	0.108695652174	4.1	0.0772508702669	8	21	4	5	0.208932596639	4	16	0	2	4	23
+SGCA	all_49_vs_exposed_noncontact	6	49	0.122448979592	10	158	0.0632911392405	2.06511627907	0.218417996403	20	70	6	10	0.180485377543	13	60	0	9	29	79
+SGCA	CDHL_12_old_ClinVar_vs_exposed_noncontact	4	12	0.333333333333	11	158	0.0696202531646	6.68181818182	0.0129597945655	8	72	4	11	0.0367801426	4	61	0	8	4	78

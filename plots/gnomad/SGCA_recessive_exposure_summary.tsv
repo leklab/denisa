@@ -1,0 +1,4 @@
+region	n_variants	hom_expected_lt1_n	hom_expected_ge1_n	hom_lt1_low_score_fraction	hom_ge1_low_score_fraction	hom_fisher_p	biallelic_expected_lt1_n	biallelic_expected_ge1_n	biallelic_lt1_low_score_fraction	biallelic_ge1_low_score_fraction	biallelic_fisher_p	N_gnomAD	pathogenic_AF_pool_Q	AF_1_expected_hom	approx_AC_1_expected_hom	AF_1_expected_biallelic	approx_AC_1_expected_biallelic
+residues_1_315	369	369	0	0.3713	NA	NA	367	2	0.3733	0	0.5319	730900	0.001237	0.00117	1710	0.0004655	680.5
+full_gene_1_387	469	469	0	0.3006	NA	NA	466	3	0.3026	0	0.5574	730900	0.001237	0.00117	1710	0.0004655	680.5
+cytoplasmic_316_387	100	100	0	0.04	NA	NA	99	1	0.0404	0	1	730900	0.001237	0.00117	1710	0.0004655	680.5

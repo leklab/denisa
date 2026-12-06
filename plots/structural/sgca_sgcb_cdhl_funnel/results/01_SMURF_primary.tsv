@@ -1,0 +1,3 @@
+protein	analysis	selected_sites_n	selected_scored_n	control_sites_n	control_scored_n	selected_mean	control_mean	selected_median	control_median	mean_difference	MW_U	rank_biserial	MW_two_sided_p
+SGCA	CDHL_12_vs_exposed_noncontact	12	12	158	156	-0.885091761052	-0.489895379695	-0.989378960583	-0.37853377044	-0.395196381357	504	-0.461538461538	0.00787199103537
+SGCB	all_210_vs_exposed_noncontact	210	210	31	30	-0.297069658378	-0.0509895711501	-0.256315789474	-0.0160263157895	-0.246080087228	2112	-0.329523809524	0.00353692181551

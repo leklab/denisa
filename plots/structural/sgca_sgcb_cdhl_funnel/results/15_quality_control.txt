@@ -1,0 +1,31 @@
+SGCA modeled positions: 317
+SGCA within 5 A of another SGC: 52
+SGCA contact AND RSA >= 0.25: 49
+SGCA CDHL selected positions: 63,68,69,70,71,74,106,108,110,111,113,115
+SGCA exposed noncontact controls: 158
+SGCA selected WT matches rabbit/human: True
+SGCA 5 Fig2e in 49: 5
+SGCA Fig2e in CDHL 12: 3
+SGCB modeled positions: 262
+SGCB within 5 A of another SGC: 227
+SGCB contact AND RSA >= 0.25: 210
+SGCB exposed noncontact controls: 31
+SGCB published Table S3 clinical missense variants (including unannotated): 168
+SGCB published Table S3 discrepant variant text labels: 1
+SGCA isolated-chain RSA >1 sites (review normalization): 257,267
+SGCB isolated-chain RSA >1 sites (review normalization): 
+SGCA high confidence missense SNV rows at selected 12: 79
+SGCA 12 distinct AA substitution scores: 71
+SGCA within CDHL exposed noncontact sensitivity p: 0.1950846274972423
+SGCA within CDHL ClinVar sensitivity p: 0.07725087026689802
+
+INPUT SHA256
+9C3C.cif	e357bc467bb44b508b4885ec13d40ca5ff7ba4f79319c238dd48d1cb118efc27
+sgca_smurf_scores_mapped_anno_v3_syn3iqr_conf_updateClinVar_v2.tsv	10b144ceec75e3fed21849f945f8f461cc75dcedee737c06f1aa8f17c8bfe92b
+SGCB_variant_scores.tsv	915de189d65a232104159477273e76a4a90d27ff0c45743acc932706512e06ea
+SGCB_rabbit_position_means.tsv	0b8dfca686b4db4e1e72556f9430fe1411b48f4e8dae8e386196b8af8ae9df5f
+JCI168156.sdt1-6.xlsx	4c20952d17216267c9c5aff34c74a8fd30de56991432f5d03f27aa1f1f546ea8
+
+SOFTWARE
+Python: 3.13.5
+NumPy: 2.3.5

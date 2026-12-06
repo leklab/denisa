@@ -1,0 +1,5 @@
+region	SGCA_sites_n	unique_contact_pairs_n	SGCA_median_B_A2	partner_median_B_A2	decision	Nature_Fig2e_example_sites_n
+CDHL	12	40	75.72	40.155	Primary_CDHL	3
+TM-proximal	17	55	94.96	42.99	Context_only	2
+TM	12	23	277.805	99.87	Context_only	0
+Cytoplasmic	8	14	335.605	156.93	Context_only	0

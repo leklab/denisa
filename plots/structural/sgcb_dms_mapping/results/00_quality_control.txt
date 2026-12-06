@@ -1,0 +1,18 @@
+SGCB DMS -> rabbit 9C3C analysis
+Source sheet: Table S2 (All Scores) / Functional_Score
+Human positions: 317
+Variants: 6023
+Numeric scores: 5980
+Missing scores excluded: 43
+Inconsistent source Variant labels (AA1/Position/AA2 used): [(133, 'M100K', 'M100L')]
+Rabbit chain b resolved residues: 262 (57-318)
+Rabbit positions with human DMS counterpart: 261
+Conserved rabbit reference AA positions: 252
+Rabbit/human AA-different positions: [70, 74, 157, 260, 274, 279, 302, 305, 309]
+Unmapped rabbit residues: [318]
+Human means range: -1.8100 to 0.6847
+Human means median: -0.1053
+
+Interpretation: lower Functional_Score = poorer SGCB surface-expression assay outcome.
+Human SGCA SMuRF and published SGCB DMS scores have different score scales.
+Raw score values must not be treated as quantitatively interchangeable.

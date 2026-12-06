@@ -1,0 +1,4 @@
+region	n_variants	rare_low	rare_total	rare_low_fraction	less_rare_low	less_rare_total	less_rare_low_fraction	fisher_OR	fisher_CI_low	fisher_CI_high	fisher_p	logistic_OR_per_10fold_lower_AF	logistic_CI_low	logistic_CI_high	logistic_p	spearman_rho	spearman_p	interpretation
+residues_1_315	369	102	266	0.3835	35	103	0.3398	1.208	0.7325	2.013	0.4724	1.127	0.7583	1.675	0.5539	0.123	0.01811	No convincing enrichment of low-score variants at lower AF.
+full_gene_1_387	469	103	337	0.3056	38	132	0.2879	1.089	0.6863	1.747	0.738	1.041	0.7037	1.541	0.8398	0.08739	0.05862	No convincing enrichment of low-score variants at lower AF.
+cytoplasmic_316_387	100	1	71	0.01408	3	29	0.1034	0.1269	0.002332	1.659	0.07222	NA	NA	NA	NA	-0.2853	0.004017	Binary low-score model sparse; interpret continuous association cautiously.

@@ -1,0 +1,3 @@
+protein	analysis	selected_PLP_sites	selected_total_sites	selected_PLP_fraction	control_PLP_sites	control_total_sites	control_PLP_fraction	Fisher_OR	Fisher_two_sided_p	selected_annotated_sites_n	control_annotated_sites_n	selected_PLP_annotated	control_PLP_annotated	annotated_only_Fisher_p	selected_VUS_n	control_VUS_n	selected_conflicting_n	control_conflicting_n	selected_unannotated_n	control_unannotated_n
+SGCA	CDHL_12_vs_exposed_noncontact	4	12	0.333333333333	10	158	0.0632911392405	7.4	0.0098979820701	8	70	4	10	0.0309507858743	4	60	0	9	4	79
+SGCB	all_210_vs_exposed_noncontact	2	210	0.00952380952381	0	31	0		1	68	11	2	0	1	66	11	8	1	134	19

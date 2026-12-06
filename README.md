@@ -23,6 +23,8 @@ Tested version:
 Python 2.7.16
 ```
 
+The structural reviewer-response scripts under `plots/structural/` use Python 3.10+; install the dependencies in each workflow’s `requirements.txt`.
+
 ### R
 
 R is required for score processing, normalization, confidence classification, and plotting.
@@ -251,3 +253,17 @@ Low-confidence variants are generally excluded from downstream analyses unless o
 All SGCA analyses are performed using codon or amino-acid position coordinates where appropriate. Protein domain analyses use SGCA domain boundaries defined by amino-acid position.
 
 The scripts in this repository are adapted from the broader SMuRF computational framework but have been modified for SGCA-specific normalization, confidence calibration, annotation, and visualization.
+
+## Reviewer-response analyses
+
+Additional SGCA analyses prepared for the manuscript revision are organized alongside the existing plotting scripts:
+
+- `data/reviewer_response/` contains the shared annotated SGCA input table used by the new reviewer-response analyses.
+- `plots/gnomad/` contains the full-gene population statistics, HWE/compound-heterozygosity exposure calculation, and revised population-frequency figure with the maximum known P/LP AF line.
+- `plots/predictor/` contains the MAVERICK, AlphaMissense, and VESM3B regional concordance analysis and scatter plots.
+- `plots/heatmap/` contains the four-track SMuRF/MAVERICK/AlphaMissense/VESM3B heatmap script.
+- `plots/structural/` contains the 9C3C SGCA/SGCB interface analysis, SGCB DMS mapping workflow, and final structural visualization.
+
+The new R scripts use the repository's `argparse` command-line convention. Their input and output paths are supplied explicitly; example commands are in the folder-specific READMEs. The four-track heatmap additionally requires `patchwork`. The revised annotation table is separate from the original `sgca_mls.tsv` and contains updated ClinVar and predictor fields (including VESM3B and EVE). Structural dependencies are documented in the corresponding subfolders.
+
+Existing scripts and the original DiMSum workflow are retained. The existing `plots/predictor/roc.r` is unchanged. OddsPath/ExCALIBR analyses are not included in this update.

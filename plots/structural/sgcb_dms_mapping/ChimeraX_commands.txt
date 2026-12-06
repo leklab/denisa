@@ -1,0 +1,209 @@
+# Run interactively from the repository root. Original manual placement steps retained.
+# create a figure for SGCA interaction analysis
+# open chimeraX and paste in commands
+
+open "plots/structural/sgca_sgcb_cdhl_funnel/inputs/9C3C.cif"
+preset ribbon
+set bgColor #d3d3d3
+
+# hide chains not needed; KEEP /a /b /d /g visible
+select /A,B,D,V,n
+transparency sel 100 target abcsp
+~select /A,B,D,V,n
+
+# hide all other ligands
+select :BA,CDP,MAN,NAG,NGA,PO4,RB0,ZN,BMA
+transparency sel 100 target abcsp
+~select :BA,CDP,MAN,NAG,NGA,PO4,RB0,ZN,BMA
+
+# repeat
+open "plots/structural/sgcb_dms_mapping/results/mean_score_sgca_rabbit.defattr"
+
+# color SGCA by mean SMuRF score
+color byattribute mean_smurf /a palette -2,#8b0000:-1,#8b0000:-0.5,white:1,#006400:2,#006400
+
+# color SGCB / SGCD / SGCG differently
+color /b #B0B0B0      # SGCB = gray
+color /d #87CEFA      # SGCD = light sky blue
+color /g #F4A460      # SGCG = sandy brown
+
+# optional: make partner chains slightly transparent so SGCA is emphasized
+transparency /b,d,g 25 target acs
+
+# focus on sarcoglycan complex
+view /a,b,d,g
+
+# save figure
+save "plots/structural/SGCA_mean_score_with_SG_partners_9c3c.png" supersample 3
+
+
+# ==================================================
+# SGCA VARIANT LABELING — 9C3C CHIMERAX
+# ==================================================
+
+# Keep existing SMuRF coloring.
+# No protein recoloring commands.
+# SGCA chain = /a
+# Right mouse button moves labels and arrows.
+
+ui mousemode right "move label"
+
+
+# ==================================================
+# 1. G68E/Q — ALREADY COMPLETED
+# ==================================================
+
+# Remove G68 selection highlight only.
+# Keep its existing label and arrow.
+
+select clear
+
+
+# ==================================================
+# 2. P73R
+# ==================================================
+
+# Select P73.
+select /a:73
+
+# Add label.
+label /a:73 residues text "P73R" color black height fixed size 18
+
+# Right-drag label into empty space.
+
+# Add thin arrow.
+2dlabels arrow start 0.63,0.60 end 0.66,0.57 color black weight 0.04
+
+# Right-drag arrow to P73.
+
+
+# ==================================================
+# 3. R74W
+# ==================================================
+
+# Deselect P73.
+select clear
+
+# Select R74.
+select /a:74
+
+# Add label.
+label /a:74 residues text "R74W" color black height fixed size 18
+
+# Right-drag label into empty space.
+
+# Add thin arrow.
+2dlabels arrow start 0.63,0.60 end 0.66,0.57 color black weight 0.04
+
+# Right-drag arrow to R74.
+
+
+# ==================================================
+# 4. R110L
+# ==================================================
+
+# Deselect R74.
+select clear
+
+# Select R110.
+select /a:110
+
+# Add label.
+label /a:110 residues text "R110L" color black height fixed size 18
+
+# Right-drag label into empty space.
+
+# Add thin arrow.
+2dlabels arrow start 0.63,0.60 end 0.66,0.57 color black weight 0.04
+
+# Right-drag arrow to R110.
+
+
+# ==================================================
+# 5. RESIDUE 116 — HOLD
+# ==================================================
+
+# Verify the exact human variant before labeling.
+# Earlier information indicated T116 rather than R116.
+# Do not label R116H without verification.
+
+
+# ==================================================
+# 6. R284C
+# ==================================================
+
+# Deselect previous residue.
+select clear
+
+# Select R284.
+select /a:284
+
+# Add label.
+label /a:284 residues text "R284C" color black height fixed size 18
+
+# Right-drag label into empty space.
+
+# Add thin arrow.
+2dlabels arrow start 0.63,0.60 end 0.66,0.57 color black weight 0.04
+
+# Right-drag arrow to R284.
+
+
+# ==================================================
+# 7. L302R
+# ==================================================
+
+# Deselect R284.
+select clear
+
+# Select L302.
+select /a:302
+
+# Add label.
+label /a:302 residues text "L302R" color black height fixed size 18
+
+# Right-drag label into empty space.
+
+# Add thin arrow.
+2dlabels arrow start 0.63,0.60 end 0.66,0.57 color black weight 0.04
+
+# Right-drag arrow to L302.
+
+
+# ==================================================
+# 8. M312R
+# ==================================================
+
+# Deselect L302.
+select clear
+
+# Select M312.
+select /a:312
+
+# Add label.
+label /a:312 residues text "M312R" color black height fixed size 18
+
+# Right-drag label into empty space.
+
+# Add thin arrow.
+2dlabels arrow start 0.63,0.60 end 0.66,0.57 color black weight 0.04
+
+# Right-drag arrow to M312.
+
+
+# ==================================================
+# FINISH
+# ==================================================
+
+# Remove last selection highlight.
+select clear
+
+# Save completed image.
+save "plots/structural/SGCA_variants_labeled.png" width 3200 height 1800 supersample 3
+
+
+open "plots/structural/sgcb_dms_mapping/results/mean_score_sgcb_rabbit_9C3C.defattr"
+color byattribute mean_sgcb_dms /b palette -1.8,#8b0000:-1.0,#b22222:-0.5,#f4a3a3:0.0,white:0.35,#90ee90:0.7,#006400
+transparency /d,g 80 target acs
+
+save "plots/structural/SGCB_mean_score_with_SG_partners_9c3c.png" supersample 3
